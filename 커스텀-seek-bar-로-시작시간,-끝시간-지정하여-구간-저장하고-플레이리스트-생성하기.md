@@ -9,3 +9,7 @@ https://developers.google.com/youtube/v3/docs/videos
 contentDetails.duration에 영상 총 시간을 아래와 같은 형식으로 표현하여 string 문자열 값을 반환해준다. 
 -> For example, a value of PT15M33S indicates that the video is 15 minutes and 33 seconds long.
 string 값을 적절히 정규식으로 처리하여 총 시간을 초 단위로 계산하면 된다.
+
+
+reference:
+https://stackoverflow.com/questions/15596753/how-do-i-get-video-durations-with-youtube-api-version-3
