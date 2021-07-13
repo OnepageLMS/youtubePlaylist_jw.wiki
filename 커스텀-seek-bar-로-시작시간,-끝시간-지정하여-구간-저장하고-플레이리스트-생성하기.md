@@ -1,4 +1,5 @@
-유투브 영상 control bar 에서 영상 시청 현황 bar 를 seek bar이라고 한다.
+유투브 영상 control bar 에서 영상 시청 현황 bar 를 seek bar이라고 한다. 
+
 seek bar를 구현하기 위해 영상 시작 시간, 끝시간을 알아야? 한다. (range를 설정하기 위해)
 시작 시간을 0으로 설정하면 되고, 영상의 끝시간을 알기 위해선 youtube API 를 사용하면 된다.
 
